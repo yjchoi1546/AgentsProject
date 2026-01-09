@@ -1,0 +1,37 @@
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# ChromaDB and vector stores
+7_vectorstore/chroma_store/
+7_vectorstore/chromadb_*/
+7_vectorstore/samsung_2025_db/
+7_vectorstore/rag_eval_20/
+
+# Large PDF and image files
+0_data/*.pdf
+0_data/*.jpg
+0_data/*.png
+0_data/Image_*
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
